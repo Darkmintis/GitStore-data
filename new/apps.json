@@ -1,7 +1,182 @@
 {
-  "lastUpdated": "2026-12-16T10:52:14.174381Z",
+  "lastUpdated": "2026-12-17T04:25:45.614022Z",
   "totalCount": 50,
   "repositories": [
+    {
+      "id": 1499251378,
+      "name": "bili-saver",
+      "fullName": "evil-flower/bili-saver",
+      "owner": {
+        "login": "evil-flower",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215616657?v=4"
+      },
+      "description": "开源的安卓 B 站视频下载器：解析 / 清晰度体积预览 / 多线程下载 / 无损合并 | Open-source Android Bilibili video downloader — quality size preview, multi-thread DASH download, lossless mux",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/evil-flower/bili-saver",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "bilibili",
+        "bilibili-downloader",
+        "dash",
+        "java",
+        "open-source",
+        "video-downloader",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/evil-flower/bili-saver/releases{/id}",
+      "updatedAt": "2026-12-17T01:58:13Z",
+      "createdAt": "2026-12-16T13:07:13Z",
+      "pushedAt": "2026-12-17T01:38:19Z"
+    },
+    {
+      "id": 1497945832,
+      "name": "coloroslab",
+      "fullName": "thesajidalam/coloroslab",
+      "owner": {
+        "login": "thesajidalam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/117466907?v=4"
+      },
+      "description": "Independent ColorOS customization app for OPPO, OnePlus and realme with Shizuku, optional root and a living feature catalog.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/thesajidalam/coloroslab",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "coloros",
+        "jetpack-compose",
+        "kotlin",
+        "oneplus",
+        "oppo",
+        "realme",
+        "root",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/thesajidalam/coloroslab/releases{/id}",
+      "updatedAt": "2026-12-16T18:15:14Z",
+      "createdAt": "2026-12-15T15:03:19Z",
+      "pushedAt": "2026-12-16T12:34:42Z"
+    },
+    {
+      "id": 1497738816,
+      "name": "CodeforcesApp",
+      "fullName": "tirth-patel06/CodeforcesApp",
+      "owner": {
+        "login": "tirth-patel06",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/185243371?v=4"
+      },
+      "description": "Android app and home-screen widgets for Codeforces: next contest, rating graph, streak, solved stats and weak tags. Material You colors, in-app updates. Free for noncommercial use.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tirth-patel06/CodeforcesApp",
+      "stargazersCount": 21,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-widget",
+        "app",
+        "codeforces",
+        "compitative-coding",
+        "compitition",
+        "compititive",
+        "compititive-programming",
+        "github-actions",
+        "kotlin",
+        "kotlin-android",
+        "material-you",
+        "material-you-theme",
+        "phone",
+        "rating-tracker",
+        "source-available",
+        "tools",
+        "widgets"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tirth-patel06/CodeforcesApp/releases{/id}",
+      "updatedAt": "2026-12-17T03:00:54Z",
+      "createdAt": "2026-12-15T12:15:41Z",
+      "pushedAt": "2026-12-16T07:11:54Z"
+    },
+    {
+      "id": 1497306300,
+      "name": "localgpt",
+      "fullName": "yazinsai/localgpt",
+      "owner": {
+        "login": "yazinsai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1846034?v=4"
+      },
+      "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yazinsai/localgpt",
+      "stargazersCount": 42,
+      "forksCount": 3,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "chatgpt",
+        "expo",
+        "ios",
+        "llama-cpp",
+        "lm-studio",
+        "local-llm",
+        "ollama",
+        "openai-compatible",
+        "privacy",
+        "react-native",
+        "self-hosted",
+        "tailscale",
+        "vllm"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yazinsai/localgpt/releases{/id}",
+      "updatedAt": "2026-12-17T04:05:33Z",
+      "createdAt": "2026-12-15T05:25:36Z",
+      "pushedAt": "2026-12-16T03:19:53Z"
+    },
+    {
+      "id": 1497232114,
+      "name": "CellScope",
+      "fullName": "viruskrew/CellScope",
+      "owner": {
+        "login": "viruskrew",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/198161663?v=4"
+      },
+      "description": "Portable RF spectrum analyzer for Android and HackRF One. Scan selected bands, compare two frequencies, follow changes in signal strength and save measurements over USB OTG. Receive only.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/viruskrew/CellScope",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "fft",
+        "hackrf",
+        "hackrf-one",
+        "java",
+        "radio-frequency",
+        "rf",
+        "rf-monitoring",
+        "sdr",
+        "signal-processing",
+        "signal-strength",
+        "software-defined-radio",
+        "spectrum",
+        "spectrum-analyzer",
+        "usb-otg",
+        "waterfall"
+      ],
+      "releasesUrl": "https://api.github.com/repos/viruskrew/CellScope/releases{/id}",
+      "updatedAt": "2026-12-16T20:10:06Z",
+      "createdAt": "2026-12-15T03:54:04Z",
+      "pushedAt": "2026-12-15T04:26:11Z"
+    },
     {
       "id": 1497227006,
       "name": "freefall",
@@ -13,8 +188,8 @@
       "description": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/colonelpanic8/freefall",
-      "stargazersCount": 59,
-      "forksCount": 17,
+      "stargazersCount": 126,
+      "forksCount": 31,
       "language": "Rust",
       "topics": [
         "android",
@@ -39,9 +214,9 @@
         "x11"
       ],
       "releasesUrl": "https://api.github.com/repos/colonelpanic8/freefall/releases{/id}",
-      "updatedAt": "2026-12-16T10:54:35Z",
+      "updatedAt": "2026-12-17T04:24:36Z",
       "createdAt": "2026-12-15T03:47:52Z",
-      "pushedAt": "2026-12-16T10:24:25Z"
+      "pushedAt": "2026-12-17T04:17:56Z"
     },
     {
       "id": 1496584681,
@@ -51,13 +226,15 @@
         "login": "nanfeng081",
         "avatarUrl": "https://avatars.githubusercontent.com/u/239829652?v=4"
       },
-      "description": "拾阶数学 2027 安徽高考 离线互动高中数学教材",
+      "description": "免费、离线、无广告的高中数学互动教材（2027 安徽高考），附可用 AI 复刻任意学科的创作套件",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nanfeng081/ShiJieMath",
-      "stargazersCount": 102,
-      "forksCount": 16,
+      "stargazersCount": 123,
+      "forksCount": 17,
       "language": "HTML",
       "topics": [
+        "agent-skills",
+        "ai-textbook",
         "android",
         "anhui",
         "education",
@@ -68,9 +245,9 @@
         "offline-first"
       ],
       "releasesUrl": "https://api.github.com/repos/nanfeng081/ShiJieMath/releases{/id}",
-      "updatedAt": "2026-12-16T10:51:58Z",
+      "updatedAt": "2026-12-17T04:16:52Z",
       "createdAt": "2026-12-14T16:13:31Z",
-      "pushedAt": "2026-12-16T09:41:33Z"
+      "pushedAt": "2026-12-16T11:08:08Z"
     },
     {
       "id": 1496504004,
@@ -83,8 +260,8 @@
       "description": "BandPilot（频段领航）1.2.4：完整保留原始求助海报与赞赏码（无损 PNG），开屏 5 秒倒计时；按运营商选最优频段，root/Shizuku 下频段级强锁 + 通用制式 + 厂商工程模式；Android APK + iOS 16+ 未签名 IPA。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/budongdaimadejilao/BandPilot",
-      "stargazersCount": 295,
-      "forksCount": 144,
+      "stargazersCount": 298,
+      "forksCount": 146,
       "language": "Kotlin",
       "topics": [
         "5g",
@@ -98,7 +275,7 @@
         "telephony"
       ],
       "releasesUrl": "https://api.github.com/repos/budongdaimadejilao/BandPilot/releases{/id}",
-      "updatedAt": "2026-12-16T10:01:56Z",
+      "updatedAt": "2026-12-16T17:31:38Z",
       "createdAt": "2026-12-14T15:10:44Z",
       "pushedAt": "2026-12-15T17:12:57Z"
     },
@@ -113,7 +290,7 @@
       "description": "Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/chenshi723/hachineo",
-      "stargazersCount": 15,
+      "stargazersCount": 19,
       "forksCount": 0,
       "language": "Standard ML",
       "topics": [
@@ -139,9 +316,9 @@
         "zero-gradle"
       ],
       "releasesUrl": "https://api.github.com/repos/chenshi723/hachineo/releases{/id}",
-      "updatedAt": "2026-12-16T08:21:08Z",
+      "updatedAt": "2026-12-16T21:48:37Z",
       "createdAt": "2026-12-13T23:35:21Z",
-      "pushedAt": "2026-12-16T04:07:42Z"
+      "pushedAt": "2026-12-17T01:18:30Z"
     },
     {
       "id": 1495533522,
@@ -154,7 +331,7 @@
       "description": "An Android App To Search Images Across Google Lens, Lenso, Yandex And More With MD3",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/BlazeFTL/Search-By-Image",
-      "stargazersCount": 3,
+      "stargazersCount": 5,
       "forksCount": 1,
       "language": "Kotlin",
       "topics": [
@@ -176,9 +353,40 @@
         "search-images"
       ],
       "releasesUrl": "https://api.github.com/repos/BlazeFTL/Search-By-Image/releases{/id}",
-      "updatedAt": "2026-12-15T11:57:08Z",
+      "updatedAt": "2026-12-16T19:16:31Z",
       "createdAt": "2026-12-13T21:53:29Z",
       "pushedAt": "2026-12-16T05:00:43Z"
+    },
+    {
+      "id": 1494814939,
+      "name": "Kiendle-ereader-Android",
+      "fullName": "dearboy9x9/Kiendle-ereader-Android",
+      "owner": {
+        "login": "dearboy9x9",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/254389267?v=4"
+      },
+      "description": "📖 App đọc sách & nghe truyện AI tiếng Việt siêu diễn cảm cho Android (EPUB, PDF, PRC, MOBI, DOCX, CBZ) — Lật trang sách thật 2D, tua ±10s màn hình khóa, miễn phí 100%, không quảng cáo.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dearboy9x9/Kiendle-ereader-Android",
+      "stargazersCount": 20,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audiobook",
+        "ebook-reader",
+        "epub",
+        "gemini-ai",
+        "jetpack-compose",
+        "kotlin",
+        "pdf-reader",
+        "tts",
+        "vietnamese"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dearboy9x9/Kiendle-ereader-Android/releases{/id}",
+      "updatedAt": "2026-12-17T03:56:33Z",
+      "createdAt": "2026-12-13T08:51:07Z",
+      "pushedAt": "2026-12-17T04:21:24Z"
     },
     {
       "id": 1494560601,
@@ -210,7 +418,7 @@
       "releasesUrl": "https://api.github.com/repos/Teststar217/Tachyon/releases{/id}",
       "updatedAt": "2026-12-15T22:58:21Z",
       "createdAt": "2026-12-13T02:30:00Z",
-      "pushedAt": "2026-12-16T02:19:11Z"
+      "pushedAt": "2026-12-17T00:34:05Z"
     },
     {
       "id": 1493992368,
@@ -249,7 +457,7 @@
       "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Joker-x-dev/DeftHand",
-      "stargazersCount": 89,
+      "stargazersCount": 95,
       "forksCount": 4,
       "language": "Kotlin",
       "topics": [
@@ -265,7 +473,7 @@
         "rule-engine"
       ],
       "releasesUrl": "https://api.github.com/repos/Joker-x-dev/DeftHand/releases{/id}",
-      "updatedAt": "2026-12-16T00:39:38Z",
+      "updatedAt": "2026-12-17T04:15:30Z",
       "createdAt": "2026-12-12T03:41:07Z",
       "pushedAt": "2026-12-15T23:58:25Z"
     },
@@ -280,8 +488,8 @@
       "description": "Fast, unofficial GitHub client for Android — review PRs, watch Actions, install release APKs, and triage notifications.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/shreyagarwal72/gitswift",
-      "stargazersCount": 12,
-      "forksCount": 0,
+      "stargazersCount": 16,
+      "forksCount": 1,
       "language": "Dart",
       "topics": [
         "ai-summary",
@@ -302,7 +510,7 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/shreyagarwal72/gitswift/releases{/id}",
-      "updatedAt": "2026-12-16T10:21:28Z",
+      "updatedAt": "2026-12-17T01:40:57Z",
       "createdAt": "2026-12-12T03:24:49Z",
       "pushedAt": "2026-12-15T19:29:45Z"
     },
@@ -350,8 +558,8 @@
       "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ShintoKosei/Opusetta",
-      "stargazersCount": 1011,
-      "forksCount": 90,
+      "stargazersCount": 1036,
+      "forksCount": 92,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -366,9 +574,39 @@
         "xposed"
       ],
       "releasesUrl": "https://api.github.com/repos/ShintoKosei/Opusetta/releases{/id}",
-      "updatedAt": "2026-12-16T10:28:33Z",
+      "updatedAt": "2026-12-17T04:23:32Z",
       "createdAt": "2026-12-11T22:53:47Z",
-      "pushedAt": "2026-12-15T07:37:37Z"
+      "pushedAt": "2026-12-17T04:07:16Z"
+    },
+    {
+      "id": 1492243674,
+      "name": "Hassle-Kam-CN",
+      "fullName": "Bai-2008/Hassle-Kam-CN",
+      "owner": {
+        "login": "Bai-2008",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123294234?v=4"
+      },
+      "description": "原作者授权中文版 Hassle Kam.｜哈苏风格相机：XPAN 65:24 宽幅 / X2D II 4:3 · LUNA.4I 影像算法 · 胶片滤镜与 3D LUT · 电影感相框 · 桌面小部件",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Bai-2008/Hassle-Kam-CN",
+      "stargazersCount": 230,
+      "forksCount": 9,
+      "language": null,
+      "topics": [
+        "android",
+        "camera",
+        "chinese-localization",
+        "hasselblad",
+        "hassle-kam",
+        "luna4i",
+        "photography",
+        "xpan",
+        "xpanmode"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bai-2008/Hassle-Kam-CN/releases{/id}",
+      "updatedAt": "2026-12-17T03:47:54Z",
+      "createdAt": "2026-12-11T05:43:27Z",
+      "pushedAt": "2026-12-17T02:32:56Z"
     },
     {
       "id": 1492132732,
@@ -414,8 +652,8 @@
       "description": "Confirm logins and actions on your site from your phone — with one swipe.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Falknat/VoxAuth",
-      "stargazersCount": 204,
-      "forksCount": 4,
+      "stargazersCount": 209,
+      "forksCount": 5,
       "language": "Go",
       "topics": [
         "2fa",
@@ -440,7 +678,7 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Falknat/VoxAuth/releases{/id}",
-      "updatedAt": "2026-12-16T08:11:51Z",
+      "updatedAt": "2026-12-17T00:13:26Z",
       "createdAt": "2026-12-11T01:26:37Z",
       "pushedAt": "2026-12-14T02:06:12Z"
     },
@@ -484,8 +722,8 @@
       "description": "NRFR Pro（非官方社区衍生重构版，致敬原作者 Antkites / Ackites/Nrfr，Apache-2.0）— 专为 Android 14/15/16/17 深度适配的 Root + Shizuku 双引擎 SIM 国家码与运营商无痕修改工具",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ken-0819/NRFR-Pro",
-      "stargazersCount": 188,
-      "forksCount": 4,
+      "stargazersCount": 198,
+      "forksCount": 5,
       "language": "Java",
       "topics": [
         "android",
@@ -497,7 +735,7 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/ken-0819/NRFR-Pro/releases{/id}",
-      "updatedAt": "2026-12-16T09:56:14Z",
+      "updatedAt": "2026-12-17T04:11:05Z",
       "createdAt": "2026-12-10T14:57:08Z",
       "pushedAt": "2026-12-15T14:05:50Z"
     },
@@ -549,8 +787,8 @@
       "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HyunSeob/droidpod",
-      "stargazersCount": 415,
-      "forksCount": 64,
+      "stargazersCount": 470,
+      "forksCount": 77,
       "language": "Java",
       "topics": [
         "accessibility",
@@ -569,9 +807,9 @@
         "tsnet"
       ],
       "releasesUrl": "https://api.github.com/repos/HyunSeob/droidpod/releases{/id}",
-      "updatedAt": "2026-12-16T10:22:54Z",
+      "updatedAt": "2026-12-17T04:04:09Z",
       "createdAt": "2026-12-10T03:10:12Z",
-      "pushedAt": "2026-12-16T10:45:27Z"
+      "pushedAt": "2026-12-17T04:10:46Z"
     },
     {
       "id": 1490597935,
@@ -584,7 +822,7 @@
       "description": "Run your own copy of Borderlands 2 VR natively on Meta Quest 2: x64 recompile + DXVK + OpenXR. No game files included.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Charliebear31/borderlands2-vr-standalone",
-      "stargazersCount": 23,
+      "stargazersCount": 24,
       "forksCount": 0,
       "language": "C",
       "topics": [
@@ -605,7 +843,7 @@
         "vulkan"
       ],
       "releasesUrl": "https://api.github.com/repos/Charliebear31/borderlands2-vr-standalone/releases{/id}",
-      "updatedAt": "2026-12-15T20:31:57Z",
+      "updatedAt": "2026-12-17T00:00:17Z",
       "createdAt": "2026-12-10T00:13:33Z",
       "pushedAt": "2026-12-16T04:09:48Z"
     },
@@ -638,7 +876,7 @@
       "releasesUrl": "https://api.github.com/repos/pixelpulsegb/aura-island/releases{/id}",
       "updatedAt": "2026-12-15T22:46:40Z",
       "createdAt": "2026-12-09T20:50:23Z",
-      "pushedAt": "2026-12-14T19:50:47Z"
+      "pushedAt": "2026-12-16T15:30:27Z"
     },
     {
       "id": 1489998103,
@@ -652,7 +890,7 @@
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/706412584/android-acs",
       "stargazersCount": 27,
-      "forksCount": 1,
+      "forksCount": 2,
       "language": "Java",
       "topics": [
         "android",
@@ -676,7 +914,7 @@
       "releasesUrl": "https://api.github.com/repos/706412584/android-acs/releases{/id}",
       "updatedAt": "2026-12-15T15:12:15Z",
       "createdAt": "2026-12-09T14:20:11Z",
-      "pushedAt": "2026-12-15T14:20:01Z"
+      "pushedAt": "2026-12-16T15:42:33Z"
     },
     {
       "id": 1489922521,
@@ -689,7 +927,7 @@
       "description": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/chiehmin/miband-pulse",
-      "stargazersCount": 31,
+      "stargazersCount": 35,
       "forksCount": 4,
       "language": "TypeScript",
       "topics": [
@@ -705,9 +943,9 @@
         "xiaomi"
       ],
       "releasesUrl": "https://api.github.com/repos/chiehmin/miband-pulse/releases{/id}",
-      "updatedAt": "2026-12-16T08:20:06Z",
+      "updatedAt": "2026-12-16T16:34:59Z",
       "createdAt": "2026-12-09T13:19:42Z",
-      "pushedAt": "2026-12-16T03:01:17Z"
+      "pushedAt": "2026-12-17T03:42:15Z"
     },
     {
       "id": 1489890511,
@@ -720,8 +958,8 @@
       "description": "Open an app. You're in iOS.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tiann/iDroid",
-      "stargazersCount": 14374,
-      "forksCount": 1591,
+      "stargazersCount": 14848,
+      "forksCount": 1658,
       "language": "C++",
       "topics": [
         "android",
@@ -729,9 +967,9 @@
         "virtual-machine"
       ],
       "releasesUrl": "https://api.github.com/repos/tiann/iDroid/releases{/id}",
-      "updatedAt": "2026-12-16T10:51:53Z",
+      "updatedAt": "2026-12-17T04:26:14Z",
       "createdAt": "2026-12-09T12:52:57Z",
-      "pushedAt": "2026-12-16T09:54:18Z"
+      "pushedAt": "2026-12-17T04:25:35Z"
     },
     {
       "id": 1489877179,
@@ -813,7 +1051,7 @@
       "description": "Memory, CPU and audio management for AYN Thor. Reduces unexpected game and emulator closures caused by Android's low-memory killer and AYN's Clean Memory, caps the CPU's maximum frequency (underclock) and provides audio profiles for the built-in speakers. Independent project, not affiliated with AYN.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/iReported504/ayn-thor-guard",
-      "stargazersCount": 31,
+      "stargazersCount": 33,
       "forksCount": 1,
       "language": "Java",
       "topics": [
@@ -828,7 +1066,7 @@
         "underclock"
       ],
       "releasesUrl": "https://api.github.com/repos/iReported504/ayn-thor-guard/releases{/id}",
-      "updatedAt": "2026-12-16T05:13:58Z",
+      "updatedAt": "2026-12-17T04:13:48Z",
       "createdAt": "2026-12-09T04:28:03Z",
       "pushedAt": "2026-12-10T06:48:53Z"
     },
@@ -843,8 +1081,8 @@
       "description": "Real Euphoria Ragdolls powered by  an improved version of Delirium(by PVCPC), the reconstruction of the iconic euphoria physics from GTA IV, as a lightweight sandbox game for mobile and pc!",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/lucsss86/PhoriaSandbox",
-      "stargazersCount": 18,
-      "forksCount": 4,
+      "stargazersCount": 25,
+      "forksCount": 6,
       "language": "GDScript",
       "topics": [
         "android",
@@ -869,9 +1107,9 @@
         "windows-app"
       ],
       "releasesUrl": "https://api.github.com/repos/lucsss86/PhoriaSandbox/releases{/id}",
-      "updatedAt": "2026-12-16T07:29:18Z",
+      "updatedAt": "2026-12-17T03:26:13Z",
       "createdAt": "2026-12-08T22:46:00Z",
-      "pushedAt": "2026-12-16T01:10:28Z"
+      "pushedAt": "2026-12-16T12:57:13Z"
     },
     {
       "id": 1488777255,
@@ -911,7 +1149,7 @@
       "description": "面向 Android 的极简、完全离线 iOS 风格原生输入法：中英全键盘与中文九宫格，纯 Kotlin 单 Canvas、librime + 雾凇拼音 ｜ Minimalist, 100% offline iOS-style Android IME (EN/ZH QWERTY & 9-Key T9) — pure Kotlin Canvas, librime + rime-ice.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CopyDeep/deepkey",
-      "stargazersCount": 22,
+      "stargazersCount": 24,
       "forksCount": 1,
       "language": "Kotlin",
       "topics": [
@@ -930,9 +1168,9 @@
         "t9"
       ],
       "releasesUrl": "https://api.github.com/repos/CopyDeep/deepkey/releases{/id}",
-      "updatedAt": "2026-12-15T12:00:23Z",
+      "updatedAt": "2026-12-16T17:06:08Z",
       "createdAt": "2026-12-08T11:20:11Z",
-      "pushedAt": "2026-12-14T19:46:50Z"
+      "pushedAt": "2026-12-16T17:25:38Z"
     },
     {
       "id": 1488305383,
@@ -945,7 +1183,7 @@
       "description": "面向五菱/宝骏系车机的纯本地离线 Android 原生开源增强基座（GPL-3.0）",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Fromnowon/SuperLingFans",
-      "stargazersCount": 25,
+      "stargazersCount": 27,
       "forksCount": 10,
       "language": "JavaScript",
       "topics": [
@@ -957,7 +1195,7 @@
         "wuling"
       ],
       "releasesUrl": "https://api.github.com/repos/Fromnowon/SuperLingFans/releases{/id}",
-      "updatedAt": "2026-12-16T03:43:03Z",
+      "updatedAt": "2026-12-17T03:23:30Z",
       "createdAt": "2026-12-08T10:30:23Z",
       "pushedAt": "2026-12-15T14:43:05Z"
     },
@@ -1003,7 +1241,7 @@
       "description": "Dark Souls III (PS4) statically recompiled to native Android arm64. Tested on Snapdragon/Adreno only. Dual-screen HUD for the AYN Thor. Bring your own game.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Lazaer-YZY/ds3-recomp",
-      "stargazersCount": 37,
+      "stargazersCount": 38,
       "forksCount": 3,
       "language": "Shell",
       "topics": [
@@ -1017,7 +1255,7 @@
         "vulkan"
       ],
       "releasesUrl": "https://api.github.com/repos/Lazaer-YZY/ds3-recomp/releases{/id}",
-      "updatedAt": "2026-12-16T09:36:13Z",
+      "updatedAt": "2026-12-16T20:50:37Z",
       "createdAt": "2026-12-07T23:23:56Z",
       "pushedAt": "2026-12-11T09:35:40Z"
     },
@@ -1050,6 +1288,47 @@
       "updatedAt": "2026-12-15T11:07:08Z",
       "createdAt": "2026-12-07T21:24:09Z",
       "pushedAt": "2026-12-12T22:41:49Z"
+    },
+    {
+      "id": 1487266705,
+      "name": "Vision",
+      "fullName": "adamosmanski/Vision",
+      "owner": {
+        "login": "adamosmanski",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62963248?v=4"
+      },
+      "description": "Turn any camera into a powerful virtual webcam with background removal and real time visual effects on Windows, Linux, MacOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/adamosmanski/Vision",
+      "stargazersCount": 370,
+      "forksCount": 42,
+      "language": "C#",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "csharp",
+        "directshow",
+        "dotnet",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "onnx-runtime",
+        "open-source",
+        "opencv",
+        "opensource",
+        "virt",
+        "virtual-camera",
+        "webcam",
+        "windows",
+        "windows-11",
+        "windows-app",
+        "wpf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/adamosmanski/Vision/releases{/id}",
+      "updatedAt": "2026-12-17T04:24:32Z",
+      "createdAt": "2026-12-07T15:53:01Z",
+      "pushedAt": "2026-12-16T14:20:02Z"
     },
     {
       "id": 1487209314,
@@ -1103,7 +1382,7 @@
       "description": "用兩塊 ESP32-S3 讓鍵盤滑鼠操作 Android 手機遊戲（USB 觸控輸出，免 root）｜Keyboard & mouse to Android touch mapper with dual ESP32-S3",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Gzzsfs/esp32-keymapper",
-      "stargazersCount": 51,
+      "stargazersCount": 52,
       "forksCount": 19,
       "language": "Java",
       "topics": [
@@ -1116,9 +1395,9 @@
         "usb-hid"
       ],
       "releasesUrl": "https://api.github.com/repos/Gzzsfs/esp32-keymapper/releases{/id}",
-      "updatedAt": "2026-12-16T06:26:23Z",
+      "updatedAt": "2026-12-16T15:52:24Z",
       "createdAt": "2026-12-07T12:13:04Z",
-      "pushedAt": "2026-12-16T09:32:15Z"
+      "pushedAt": "2026-12-16T20:20:04Z"
     },
     {
       "id": 1486935279,
@@ -1239,7 +1518,7 @@
       "description": "A modern cross-platform proxy client for Android, Windows, and macOS powered by sing-box",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hacrubin/HacBox",
-      "stargazersCount": 96,
+      "stargazersCount": 98,
       "forksCount": 4,
       "language": "Kotlin",
       "topics": [
@@ -1263,9 +1542,9 @@
         "xhttp"
       ],
       "releasesUrl": "https://api.github.com/repos/hacrubin/HacBox/releases{/id}",
-      "updatedAt": "2026-12-16T00:12:38Z",
+      "updatedAt": "2026-12-16T20:33:50Z",
       "createdAt": "2026-12-07T09:26:23Z",
-      "pushedAt": "2026-12-15T17:04:18Z"
+      "pushedAt": "2026-12-17T03:16:20Z"
     },
     {
       "id": 1486779793,
@@ -1350,7 +1629,7 @@
       "description": "Flagship ColorOS features, unlocked on every OnePlus/Oppo/Realme device",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thedeadunknown/TrueColorOS",
-      "stargazersCount": 10,
+      "stargazersCount": 12,
       "forksCount": 1,
       "language": "Kotlin",
       "topics": [
@@ -1365,7 +1644,7 @@
         "systemui"
       ],
       "releasesUrl": "https://api.github.com/repos/thedeadunknown/TrueColorOS/releases{/id}",
-      "updatedAt": "2026-12-16T08:40:58Z",
+      "updatedAt": "2026-12-16T15:58:55Z",
       "createdAt": "2026-12-07T06:10:35Z",
       "pushedAt": "2026-12-11T12:07:06Z"
     },
@@ -1380,7 +1659,7 @@
       "description": "基于 Android 原生无障碍服务的腾讯元宝每日积分任务与积分自动兑换助手，支持微信/QQ双号独立管理。| Native Android Accessibility assistant for Tencent Yuanbao daily point tasks, auto-redemption, and dual-account switching.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Karos44/YuanBao-DailyHelper",
-      "stargazersCount": 20,
+      "stargazersCount": 21,
       "forksCount": 3,
       "language": "Java",
       "topics": [
@@ -1391,260 +1670,9 @@
         "java"
       ],
       "releasesUrl": "https://api.github.com/repos/Karos44/YuanBao-DailyHelper/releases{/id}",
-      "updatedAt": "2026-12-16T02:32:36Z",
+      "updatedAt": "2026-12-16T13:39:19Z",
       "createdAt": "2026-12-07T05:39:46Z",
-      "pushedAt": "2026-12-15T00:46:12Z"
-    },
-    {
-      "id": 1486486779,
-      "name": "Lajur",
-      "fullName": "malikabdl/Lajur",
-      "owner": {
-        "login": "malikabdl",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/15508868?v=4"
-      },
-      "description": "3D driver assistant for Android head units — YOLOv8, FCW/LDW, navigation, weather (AGPL-3.0)",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/malikabdl/Lajur",
-      "stargazersCount": 20,
-      "forksCount": 6,
-      "language": "Kotlin",
-      "topics": [
-        "adas",
-        "android",
-        "head-unit",
-        "indonesia",
-        "jetpack-compose",
-        "opengl-es",
-        "yolov8"
-      ],
-      "releasesUrl": "https://api.github.com/repos/malikabdl/Lajur/releases{/id}",
-      "updatedAt": "2026-12-15T07:12:12Z",
-      "createdAt": "2026-12-07T03:21:43Z",
-      "pushedAt": "2026-12-16T06:56:32Z"
-    },
-    {
-      "id": 1486414612,
-      "name": "colorosicons",
-      "fullName": "zopulus/colorosicons",
-      "owner": {
-        "login": "zopulus",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/139482328?v=4"
-      },
-      "description": "适用于 ColorOS / OxygenOS / Realme UI 的第三方应用图标生成与重绘工具。支持暗色、ART+ 与莫奈风格重构、底部横幅与角标剥离，提供免 Root 动态图标包与 ColorOS 17 Root 模块双模式。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/zopulus/colorosicons",
-      "stargazersCount": 35,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "coloros",
-        "icon-pack",
-        "jetpack-compose",
-        "kernelsu",
-        "magisk",
-        "material-you",
-        "monet",
-        "oneplus",
-        "onnxruntime",
-        "oppo",
-        "oxygenos",
-        "realme-ui"
-      ],
-      "releasesUrl": "https://api.github.com/repos/zopulus/colorosicons/releases{/id}",
-      "updatedAt": "2026-12-15T19:45:19Z",
-      "createdAt": "2026-12-07T01:46:15Z",
-      "pushedAt": "2026-12-09T03:20:49Z"
-    },
-    {
-      "id": 1486397324,
-      "name": "nndesk-mobile",
-      "fullName": "kongweiguang/nndesk-mobile",
-      "owner": {
-        "login": "kongweiguang",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/64564759?v=4"
-      },
-      "description": "Official native Android (Jetpack Compose) & iOS (SwiftUI) remote desktop client for nnDesk with shared Rust + Iroh 1.5 P2P core, hardware decode, terminal & file transfer | nnDesk 官方原生移动端（Android/iOS），共享 Rust + Iroh 1.5 内核与硬解远控工具箱",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/kongweiguang/nndesk-mobile",
-      "stargazersCount": 20,
-      "forksCount": 5,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "ios",
-        "iroh",
-        "jetpack-compose",
-        "nndesk",
-        "opus",
-        "p2p",
-        "quic",
-        "remote-desktop",
-        "rust",
-        "swiftui",
-        "uniffi"
-      ],
-      "releasesUrl": "https://api.github.com/repos/kongweiguang/nndesk-mobile/releases{/id}",
-      "updatedAt": "2026-12-16T07:05:35Z",
-      "createdAt": "2026-12-07T01:22:22Z",
-      "pushedAt": "2026-12-14T05:26:46Z"
-    },
-    {
-      "id": 1486261460,
-      "name": "MH4U-Project-Zax",
-      "fullName": "ZaxParra22/MH4U-Project-Zax",
-      "owner": {
-        "login": "ZaxParra22",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/199869107?v=4"
-      },
-      "description": "MH4U port Android (mh4uandroid): Monster Hunter 4 Ultimate for Android, APK arm64 · MH4U-Project Zax, port de Monster Hunter 4 Ultimate para Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ZaxParra22/MH4U-Project-Zax",
-      "stargazersCount": 23,
-      "forksCount": 0,
-      "language": "C++",
-      "topics": [
-        "3ds",
-        "android",
-        "android-port",
-        "apk",
-        "game-port",
-        "mh4u",
-        "mh4u-android",
-        "mh4u-port",
-        "mh4uandroid",
-        "monster-hunter",
-        "monster-hunter-4-ultimate",
-        "recompilation"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ZaxParra22/MH4U-Project-Zax/releases{/id}",
-      "updatedAt": "2026-12-15T18:49:54Z",
-      "createdAt": "2026-12-06T21:54:25Z",
-      "pushedAt": "2026-12-12T18:43:33Z"
-    },
-    {
-      "id": 1486136483,
-      "name": "nochebeat-android",
-      "fullName": "ronnypro1/nochebeat-android",
-      "owner": {
-        "login": "ronnypro1",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/77854490?v=4"
-      },
-      "description": "NocheBeat para Android: reproductor de musica neon hecho con Kotlin y Rust",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ronnypro1/nochebeat-android",
-      "stargazersCount": 25,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "jetpack-compose",
-        "kotlin",
-        "music-player",
-        "neon",
-        "rust"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ronnypro1/nochebeat-android/releases{/id}",
-      "updatedAt": "2026-12-12T19:16:03Z",
-      "createdAt": "2026-12-06T19:17:12Z",
-      "pushedAt": "2026-12-14T02:29:00Z"
-    },
-    {
-      "id": 1486044986,
-      "name": "Melody",
-      "fullName": "NafisImtiaz/Melody",
-      "owner": {
-        "login": "NafisImtiaz",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/59611780?v=4"
-      },
-      "description": "A simple Windows Phone inspired music player app for Android ",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/NafisImtiaz/Melody",
-      "stargazersCount": 3,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "android-application",
-        "audio-player",
-        "audiophile",
-        "music-player"
-      ],
-      "releasesUrl": "https://api.github.com/repos/NafisImtiaz/Melody/releases{/id}",
-      "updatedAt": "2026-12-16T08:34:08Z",
-      "createdAt": "2026-12-06T17:37:58Z",
-      "pushedAt": "2026-12-15T19:17:53Z"
-    },
-    {
-      "id": 1485464078,
-      "name": "android-remote",
-      "fullName": "CatEacc/android-remote",
-      "owner": {
-        "login": "CatEacc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/182635014?v=4"
-      },
-      "description": "零依赖开源全平台 60 FPS 远控与 Computer-Use + Phone-Use AI MCP 平台：Win/macOS/Ubuntu/Debian/Android 互控、DXGI 硬编防堆帧、手势与窗口切换、18 个 AI MCP 工具与 369 KB 双主题 APK",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/CatEacc/android-remote",
-      "stargazersCount": 20,
-      "forksCount": 8,
-      "language": "HTML",
-      "topics": [
-        "60fps",
-        "adb",
-        "ai-agent",
-        "android",
-        "automation",
-        "cloudflare-tunnel",
-        "h264",
-        "lan",
-        "mcp",
-        "mcp-server",
-        "nodejs",
-        "remote-control",
-        "remote-desktop",
-        "scrcpy",
-        "screen-mirroring",
-        "self-hosted",
-        "tailscale",
-        "webcodecs",
-        "windows",
-        "zero-dependency"
-      ],
-      "releasesUrl": "https://api.github.com/repos/CatEacc/android-remote/releases{/id}",
-      "updatedAt": "2026-12-16T02:11:50Z",
-      "createdAt": "2026-12-06T06:30:38Z",
-      "pushedAt": "2026-12-13T11:59:58Z"
-    },
-    {
-      "id": 1485368311,
-      "name": "Sesame-Lovesky",
-      "fullName": "Loveskyfullmoon/Sesame-Lovesky",
-      "owner": {
-        "login": "Loveskyfullmoon",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/314125600?v=4"
-      },
-      "description": "芝麻粒-Lovesky：基于 Sesame-M / Sesame-GR 的支付宝蚂蚁森林等任务模块，Miuix UI，LSPosed API 102。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Loveskyfullmoon/Sesame-Lovesky",
-      "stargazersCount": 63,
-      "forksCount": 5,
-      "language": "Java",
-      "topics": [
-        "alipay",
-        "android",
-        "antforest",
-        "lsposed",
-        "miuix",
-        "sesame",
-        "xposed"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Loveskyfullmoon/Sesame-Lovesky/releases{/id}",
-      "updatedAt": "2026-12-16T04:29:23Z",
-      "createdAt": "2026-12-06T03:59:44Z",
-      "pushedAt": "2026-12-15T20:24:08Z"
+      "pushedAt": "2026-12-17T03:55:26Z"
     }
   ]
 }
