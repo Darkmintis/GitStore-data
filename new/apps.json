@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T03:24:01.569384Z",
+  "lastUpdated": "2026-12-21T03:44:00.116995Z",
   "totalCount": 50,
   "repositories": [
     {
@@ -25,7 +25,7 @@
       "releasesUrl": "https://api.github.com/repos/ItsTesy/baka/releases{/id}",
       "updatedAt": "2026-12-20T01:31:52Z",
       "createdAt": "2026-12-19T22:19:38Z",
-      "pushedAt": "2026-12-19T22:23:08Z"
+      "pushedAt": "2026-12-20T18:30:29Z"
     },
     {
       "id": 1502715796,
@@ -38,7 +38,7 @@
       "description": "锤子阅读 · RSS 版 —— 优雅阅读永不过时。基于原版锤子阅读深度改造的纯 RSS 阅读器，无登录、无推送、无广告。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/BBBBQAQ/smartisan-reader-rss",
-      "stargazersCount": 6,
+      "stargazersCount": 5,
       "forksCount": 0,
       "language": "Java",
       "topics": [
@@ -50,9 +50,9 @@
         "smartisan-reader"
       ],
       "releasesUrl": "https://api.github.com/repos/BBBBQAQ/smartisan-reader-rss/releases{/id}",
-      "updatedAt": "2026-12-20T01:05:05Z",
+      "updatedAt": "2026-12-20T04:46:10Z",
       "createdAt": "2026-12-19T00:50:01Z",
-      "pushedAt": "2026-12-20T01:35:17Z"
+      "pushedAt": "2026-12-20T17:09:05Z"
     },
     {
       "id": 1501565531,
@@ -65,7 +65,7 @@
       "description": "Control desktop dictation, move the pointer and press Enter from your Android phone over Bluetooth. No desktop companion required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/fullcircle-24/viboard",
-      "stargazersCount": 21,
+      "stargazersCount": 23,
       "forksCount": 0,
       "language": "Java",
       "topics": [
@@ -81,7 +81,7 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/fullcircle-24/viboard/releases{/id}",
-      "updatedAt": "2026-12-20T01:13:41Z",
+      "updatedAt": "2026-12-21T00:43:24Z",
       "createdAt": "2026-12-18T04:56:12Z",
       "pushedAt": "2026-12-18T17:37:55Z"
     },
@@ -96,8 +96,8 @@
       "description": "Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a FairPlay authorization, and install them to iDroid in one tap.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/WindySha/iOSStore",
-      "stargazersCount": 32,
-      "forksCount": 2,
+      "stargazersCount": 43,
+      "forksCount": 4,
       "language": "C++",
       "topics": [
         "android",
@@ -113,9 +113,89 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/WindySha/iOSStore/releases{/id}",
-      "updatedAt": "2026-12-20T01:21:57Z",
+      "updatedAt": "2026-12-21T02:48:25Z",
       "createdAt": "2026-12-18T04:03:29Z",
       "pushedAt": "2026-12-18T19:28:43Z"
+    },
+    {
+      "id": 1500451483,
+      "name": "memo-notes",
+      "fullName": "cndichengyu/memo-notes",
+      "owner": {
+        "login": "cndichengyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/108564000?v=4"
+      },
+      "description": "一款 iOS 风格的安卓原生富文本备忘录 · Kotlin + Jetpack Compose + 本地 SQLite",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cndichengyu/memo-notes",
+      "stargazersCount": 21,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fluent-emoji",
+        "jetpack-compose",
+        "kotlin",
+        "notes",
+        "offline-first",
+        "rich-text-editor",
+        "sqlite"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cndichengyu/memo-notes/releases{/id}",
+      "updatedAt": "2026-12-20T19:34:49Z",
+      "createdAt": "2026-12-17T09:37:52Z",
+      "pushedAt": "2026-12-20T09:11:48Z"
+    },
+    {
+      "id": 1499991602,
+      "name": "CXpowerX",
+      "fullName": "lselisi/CXpowerX",
+      "owner": {
+        "login": "lselisi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/159714282?v=4"
+      },
+      "description": "CXpowerX 发布仓库：学习通 LSPosed 模块 APK、校验值与使用说明",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lselisi/CXpowerX",
+      "stargazersCount": 30,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "chaoxing",
+        "lsposed",
+        "xposed"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lselisi/CXpowerX/releases{/id}",
+      "updatedAt": "2026-12-21T01:19:20Z",
+      "createdAt": "2026-12-17T01:06:22Z",
+      "pushedAt": "2026-12-20T12:14:50Z"
+    },
+    {
+      "id": 1499574298,
+      "name": "tentako",
+      "fullName": "ProfessorEngineergit/tentako",
+      "owner": {
+        "login": "ProfessorEngineergit",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209242591?v=4"
+      },
+      "description": "Free and open source Android client for GitHub",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ProfessorEngineergit/tentako",
+      "stargazersCount": 20,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fdroid",
+        "github-client",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ProfessorEngineergit/tentako/releases{/id}",
+      "updatedAt": "2026-12-20T22:19:25Z",
+      "createdAt": "2026-12-16T17:23:45Z",
+      "pushedAt": "2026-12-20T15:02:53Z"
     },
     {
       "id": 1499251378,
@@ -158,8 +238,8 @@
       "description": "An open-source Skydive alternative for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LarryWg/freedive",
-      "stargazersCount": 159,
-      "forksCount": 21,
+      "stargazersCount": 224,
+      "forksCount": 25,
       "language": "Kotlin",
       "topics": [
         "ai-agents",
@@ -176,7 +256,7 @@
         "voice-assistant"
       ],
       "releasesUrl": "https://api.github.com/repos/LarryWg/freedive/releases{/id}",
-      "updatedAt": "2026-12-20T03:16:43Z",
+      "updatedAt": "2026-12-21T03:45:56Z",
       "createdAt": "2026-12-16T06:43:08Z",
       "pushedAt": "2026-12-19T20:58:05Z"
     },
@@ -191,7 +271,7 @@
       "description": "Native Android and iOS client for TailRemote v2.1.0 hosts. Rust core (str0m), thin Kotlin/Swift shells, hardware video decoding.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/akari-sora/taildesk-mobile",
-      "stargazersCount": 28,
+      "stargazersCount": 31,
       "forksCount": 4,
       "language": "Kotlin",
       "topics": [
@@ -204,7 +284,7 @@
         "webrtc"
       ],
       "releasesUrl": "https://api.github.com/repos/akari-sora/taildesk-mobile/releases{/id}",
-      "updatedAt": "2026-12-19T14:23:30Z",
+      "updatedAt": "2026-12-21T02:44:30Z",
       "createdAt": "2026-12-16T06:22:15Z",
       "pushedAt": "2026-12-19T15:23:32Z"
     },
@@ -252,11 +332,11 @@
         "login": "iras1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127682059?v=4"
       },
-      "description": "特勤处助手 · 《三角洲行动》安卓版自动收菜助手，支持四站同步、后台巡检、自动解锁、收益排行和自定义制造队列。Android 11+ · Shizuku / Root",
+      "description": "特勤处助手 · 三角洲自动化工具｜《三角洲行动》免费开源安卓版自动收菜助手。支持特勤处自动制造、多分身托管、定时上号、收益统计、多渠道消息推送。Android 11+ · Shizuku / Root",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/iras1/DeltaForceAssistant-Android",
-      "stargazersCount": 68,
-      "forksCount": 7,
+      "stargazersCount": 79,
+      "forksCount": 8,
       "language": "Java",
       "topics": [
         "android",
@@ -271,9 +351,9 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/iras1/DeltaForceAssistant-Android/releases{/id}",
-      "updatedAt": "2026-12-19T22:11:14Z",
+      "updatedAt": "2026-12-21T03:02:03Z",
       "createdAt": "2026-12-15T19:29:35Z",
-      "pushedAt": "2026-12-19T23:27:11Z"
+      "pushedAt": "2026-12-20T19:33:27Z"
     },
     {
       "id": 1498250782,
@@ -286,7 +366,7 @@
       "description": "Free, open-source Dynamic Island-style live activities pill for Android. No ads, no tracking, no INTERNET permission.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mohnish-ydv/mohnish-island",
-      "stargazersCount": 7,
+      "stargazersCount": 13,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -302,9 +382,9 @@
         "open-source"
       ],
       "releasesUrl": "https://api.github.com/repos/mohnish-ydv/mohnish-island/releases{/id}",
-      "updatedAt": "2026-12-19T17:12:51Z",
+      "updatedAt": "2026-12-20T16:55:01Z",
       "createdAt": "2026-12-15T19:16:22Z",
-      "pushedAt": "2026-12-19T07:05:04Z"
+      "pushedAt": "2026-12-20T16:57:23Z"
     },
     {
       "id": 1497945832,
@@ -317,7 +397,7 @@
       "description": "Independent ColorOS customization app for OPPO, OnePlus and realme with Shizuku, optional root and a living feature catalog.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thesajidalam/coloroslab",
-      "stargazersCount": 4,
+      "stargazersCount": 6,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -333,9 +413,9 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/thesajidalam/coloroslab/releases{/id}",
-      "updatedAt": "2026-12-17T16:14:30Z",
+      "updatedAt": "2026-12-20T13:55:30Z",
       "createdAt": "2026-12-15T15:03:19Z",
-      "pushedAt": "2026-12-18T16:09:43Z"
+      "pushedAt": "2026-12-20T07:31:34Z"
     },
     {
       "id": 1497738816,
@@ -389,8 +469,8 @@
       "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/yazinsai/localgpt",
-      "stargazersCount": 55,
-      "forksCount": 2,
+      "stargazersCount": 58,
+      "forksCount": 3,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -409,7 +489,7 @@
         "vllm"
       ],
       "releasesUrl": "https://api.github.com/repos/yazinsai/localgpt/releases{/id}",
-      "updatedAt": "2026-12-19T22:53:08Z",
+      "updatedAt": "2026-12-21T00:01:46Z",
       "createdAt": "2026-12-15T05:25:36Z",
       "pushedAt": "2026-12-19T04:43:25Z"
     },
@@ -465,8 +545,8 @@
       "description": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/colonelpanic8/freefall",
-      "stargazersCount": 287,
-      "forksCount": 61,
+      "stargazersCount": 310,
+      "forksCount": 64,
       "language": "Rust",
       "topics": [
         "android",
@@ -491,9 +571,9 @@
         "x11"
       ],
       "releasesUrl": "https://api.github.com/repos/colonelpanic8/freefall/releases{/id}",
-      "updatedAt": "2026-12-20T03:24:50Z",
+      "updatedAt": "2026-12-21T03:34:05Z",
       "createdAt": "2026-12-15T03:47:52Z",
-      "pushedAt": "2026-12-19T00:23:48Z"
+      "pushedAt": "2026-12-21T00:19:40Z"
     },
     {
       "id": 1496666681,
@@ -506,12 +586,15 @@
       "description": "Android HTTP(S) intercepting proxy, fully on-device",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/frankheat/gingersnap",
-      "stargazersCount": 20,
+      "stargazersCount": 32,
       "forksCount": 2,
       "language": "Java",
       "topics": [
         "android",
         "android-app",
+        "android-security",
+        "bug-bounty",
+        "burp-alternative",
         "developer-tools",
         "http",
         "http-debugging",
@@ -520,13 +603,16 @@
         "intercepting-proxy",
         "mobile-security",
         "network-analysis",
+        "penetration-testing",
+        "pentest-tools",
+        "pentesting",
         "web-security",
         "webview"
       ],
       "releasesUrl": "https://api.github.com/repos/frankheat/gingersnap/releases{/id}",
-      "updatedAt": "2026-12-20T02:23:15Z",
+      "updatedAt": "2026-12-20T23:21:31Z",
       "createdAt": "2026-12-14T17:18:50Z",
-      "pushedAt": "2026-12-19T22:05:19Z"
+      "pushedAt": "2026-12-20T21:51:55Z"
     },
     {
       "id": 1496584681,
@@ -539,7 +625,7 @@
       "description": "ShiJieMath 拾阶数学·2027 新高考全国Ⅰ卷｜免费、可离线、无广告的高中数学互动教材，附 AI 跨学科创作套件",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nanfeng081/ShiJieMath",
-      "stargazersCount": 162,
+      "stargazersCount": 166,
       "forksCount": 19,
       "language": "HTML",
       "topics": [
@@ -556,7 +642,7 @@
         "pwa"
       ],
       "releasesUrl": "https://api.github.com/repos/nanfeng081/ShiJieMath/releases{/id}",
-      "updatedAt": "2026-12-20T02:18:08Z",
+      "updatedAt": "2026-12-21T03:19:28Z",
       "createdAt": "2026-12-14T16:13:31Z",
       "pushedAt": "2026-12-19T14:11:15Z"
     },
@@ -609,11 +695,11 @@
         "login": "budongdaimadejilao",
         "avatarUrl": "https://avatars.githubusercontent.com/u/265556192?v=4"
       },
-      "description": "BandPilot（频段领航）1.2.4：完整保留原始求助海报与赞赏码（无损 PNG），开屏 5 秒倒计时；按运营商选最优频段，root/Shizuku 下频段级强锁 + 通用制式 + 厂商工程模式；Android APK + iOS 16+ 未签名 IPA。",
+      "description": "BandPilot（频段领航）1.3.2：无开屏广告；频段排行页修复；root 授权自动识别；MediaTek AT+EPBSE/AT+EPBSEH + rild-atci 强锁；Android APK + iOS 16+ 未签名 IPA。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/budongdaimadejilao/BandPilot",
-      "stargazersCount": 300,
-      "forksCount": 151,
+      "stargazersCount": 304,
+      "forksCount": 150,
       "language": "Kotlin",
       "topics": [
         "5g",
@@ -627,9 +713,9 @@
         "telephony"
       ],
       "releasesUrl": "https://api.github.com/repos/budongdaimadejilao/BandPilot/releases{/id}",
-      "updatedAt": "2026-12-19T14:47:22Z",
+      "updatedAt": "2026-12-20T20:17:05Z",
       "createdAt": "2026-12-14T15:10:44Z",
-      "pushedAt": "2026-12-15T17:12:57Z"
+      "pushedAt": "2026-12-20T07:14:32Z"
     },
     {
       "id": 1496292375,
@@ -685,7 +771,7 @@
       "htmlUrl": "https://github.com/chenshi723/hachineo",
       "stargazersCount": 18,
       "forksCount": 0,
-      "language": "Standard ML",
+      "language": null,
       "topics": [
         "ai-agent",
         "ai-coding-agent",
@@ -709,9 +795,9 @@
         "zero-gradle"
       ],
       "releasesUrl": "https://api.github.com/repos/chenshi723/hachineo/releases{/id}",
-      "updatedAt": "2026-12-19T16:12:13Z",
+      "updatedAt": "2026-12-20T13:48:45Z",
       "createdAt": "2026-12-13T23:35:21Z",
-      "pushedAt": "2026-12-18T13:02:09Z"
+      "pushedAt": "2026-12-20T13:43:54Z"
     },
     {
       "id": 1495533522,
@@ -772,9 +858,9 @@
         "xposed"
       ],
       "releasesUrl": "https://api.github.com/repos/Tomorisuki2333/AeroLoc/releases{/id}",
-      "updatedAt": "2026-12-20T03:16:19Z",
+      "updatedAt": "2026-12-20T17:32:48Z",
       "createdAt": "2026-12-13T16:49:53Z",
-      "pushedAt": "2026-12-20T03:13:53Z"
+      "pushedAt": "2026-12-20T06:26:05Z"
     },
     {
       "id": 1495081525,
@@ -787,8 +873,8 @@
       "description": "AliveSmusic：基于 AuraPlayer 二次修改的本地与云端 Android 音乐播放器（网易云 / QQ 音乐 / 酷狗），AGPL-3.0-or-later 开源。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/1989930042-pixel/AliveSmusic",
-      "stargazersCount": 20,
-      "forksCount": 1,
+      "stargazersCount": 24,
+      "forksCount": 2,
       "language": "Kotlin",
       "topics": [
         "agpl",
@@ -799,7 +885,7 @@
         "music-player"
       ],
       "releasesUrl": "https://api.github.com/repos/1989930042-pixel/AliveSmusic/releases{/id}",
-      "updatedAt": "2026-12-19T11:58:49Z",
+      "updatedAt": "2026-12-20T22:13:28Z",
       "createdAt": "2026-12-13T13:51:09Z",
       "pushedAt": "2026-12-19T03:55:22Z"
     },
@@ -833,6 +919,47 @@
       "updatedAt": "2026-12-18T01:49:22Z",
       "createdAt": "2026-12-13T08:51:07Z",
       "pushedAt": "2026-12-18T00:40:48Z"
+    },
+    {
+      "id": 1494809265,
+      "name": "NoraAI-TextCam",
+      "fullName": "Shroud15/NoraAI-TextCam",
+      "owner": {
+        "login": "Shroud15",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/178136041?v=4"
+      },
+      "description": "Open-source no-root Android app (APK) for Nuance Labs (Emma & Nora AI / Nuplex, app.nuancelabs.ai) — privacy & accessibility AI video call client. Talk without showing your face or speaking via WebView WebRTC LiveKit Virtual Text & Media Camera, Offline Silent TTS text-to-speech virtual microphone (no real mic), and synced video audio.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Shroud15/NoraAI-TextCam",
+      "stargazersCount": 3,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "android",
+        "android-app",
+        "apk",
+        "conversational-ai",
+        "emma-ai",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "livekit",
+        "no-root",
+        "nora-ai",
+        "nuance-labs",
+        "privacy",
+        "text-to-speech",
+        "video-call",
+        "virtual-camera",
+        "virtual-microphone",
+        "webrtc",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Shroud15/NoraAI-TextCam/releases{/id}",
+      "updatedAt": "2026-12-20T10:16:14Z",
+      "createdAt": "2026-12-13T08:44:10Z",
+      "pushedAt": "2026-12-13T12:47:12Z"
     },
     {
       "id": 1494560601,
@@ -877,7 +1004,7 @@
       "description": "把安卓备用机的短信/验证码/通知/来电转发到 iPhone 或另一台安卓；接收端内置 ntfy，电话走运营商呼叫转移",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mixsad/AirBridge",
-      "stargazersCount": 38,
+      "stargazersCount": 43,
       "forksCount": 2,
       "language": "Kotlin",
       "topics": [
@@ -892,9 +1019,37 @@
         "sms-forwarder"
       ],
       "releasesUrl": "https://api.github.com/repos/mixsad/AirBridge/releases{/id}",
-      "updatedAt": "2026-12-19T21:29:29Z",
+      "updatedAt": "2026-12-21T01:21:24Z",
       "createdAt": "2026-12-12T18:45:08Z",
-      "pushedAt": "2026-12-19T14:55:38Z"
+      "pushedAt": "2026-12-20T19:27:45Z"
+    },
+    {
+      "id": 1494141133,
+      "name": "GuoDuo-Android",
+      "fullName": "81199000/GuoDuo-Android",
+      "owner": {
+        "login": "81199000",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9621260?v=4"
+      },
+      "description": "GuoDuo 的安卓手机版：红果短剧第三方客户端，一个安装包适配直板机 / 折叠屏 / 平板，能投到 GuoDuo TV 接着看",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/81199000/GuoDuo-Android",
+      "stargazersCount": 21,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "foldable",
+        "guoduo",
+        "hongguo",
+        "jetpack-compose",
+        "media3",
+        "short-drama"
+      ],
+      "releasesUrl": "https://api.github.com/repos/81199000/GuoDuo-Android/releases{/id}",
+      "updatedAt": "2026-12-20T16:17:33Z",
+      "createdAt": "2026-12-12T16:54:49Z",
+      "pushedAt": "2026-12-21T03:00:40Z"
     },
     {
       "id": 1494032822,
@@ -907,7 +1062,7 @@
       "description": "Võ Lâm Truyền Kỳ I — Offline ARPG (Windows PC, macOS Apple Silicon, Android & iOS) · Nguyễn Quốc Bảo",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases",
-      "stargazersCount": 29,
+      "stargazersCount": 30,
       "forksCount": 15,
       "language": null,
       "topics": [
@@ -923,9 +1078,9 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/baobao1712/VLTK1-Offline-ARPG-Releases/releases{/id}",
-      "updatedAt": "2026-12-19T15:07:36Z",
+      "updatedAt": "2026-12-20T10:01:45Z",
       "createdAt": "2026-12-12T15:07:43Z",
-      "pushedAt": "2026-12-20T01:52:38Z"
+      "pushedAt": "2026-12-21T03:05:41Z"
     },
     {
       "id": 1493992368,
@@ -964,7 +1119,7 @@
       "description": "Run native Android apps (Kotlin, Java, Jetpack Compose) live on your phone from your PC. Save a file, see it on the phone in seconds, like Expo Go for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Rudrasamadhiya/kodok",
-      "stargazersCount": 9,
+      "stargazersCount": 11,
       "forksCount": 1,
       "language": "Kotlin",
       "topics": [
@@ -990,9 +1145,9 @@
         "mobile-development"
       ],
       "releasesUrl": "https://api.github.com/repos/Rudrasamadhiya/kodok/releases{/id}",
-      "updatedAt": "2026-12-19T14:51:27Z",
+      "updatedAt": "2026-12-20T20:01:23Z",
       "createdAt": "2026-12-12T11:44:43Z",
-      "pushedAt": "2026-12-17T19:51:47Z"
+      "pushedAt": "2026-12-20T09:59:01Z"
     },
     {
       "id": 1493616699,
@@ -1006,7 +1161,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dzul019/termon-android",
       "stargazersCount": 4,
-      "forksCount": 0,
+      "forksCount": 1,
       "language": "Java",
       "topics": [
         "ai-agent",
@@ -1029,7 +1184,7 @@
       "releasesUrl": "https://api.github.com/repos/dzul019/termon-android/releases{/id}",
       "updatedAt": "2026-12-18T03:57:00Z",
       "createdAt": "2026-12-12T07:08:29Z",
-      "pushedAt": "2026-12-19T11:54:20Z"
+      "pushedAt": "2026-12-20T08:05:35Z"
     },
     {
       "id": 1493461274,
@@ -1042,8 +1197,8 @@
       "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Joker-x-dev/DeftHand",
-      "stargazersCount": 162,
-      "forksCount": 7,
+      "stargazersCount": 182,
+      "forksCount": 10,
       "language": "Kotlin",
       "topics": [
         "ai-agent",
@@ -1058,7 +1213,7 @@
         "rule-engine"
       ],
       "releasesUrl": "https://api.github.com/repos/Joker-x-dev/DeftHand/releases{/id}",
-      "updatedAt": "2026-12-20T02:53:49Z",
+      "updatedAt": "2026-12-21T03:26:48Z",
       "createdAt": "2026-12-12T03:41:07Z",
       "pushedAt": "2026-12-19T18:22:27Z"
     },
@@ -1073,7 +1228,7 @@
       "description": "Fast, unofficial GitHub client for Android — review PRs, watch Actions, install release APKs, and triage notifications.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/shreyagarwal72/gitswift",
-      "stargazersCount": 21,
+      "stargazersCount": 22,
       "forksCount": 2,
       "language": "Dart",
       "topics": [
@@ -1095,7 +1250,7 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/shreyagarwal72/gitswift/releases{/id}",
-      "updatedAt": "2026-12-19T14:15:17Z",
+      "updatedAt": "2026-12-20T05:28:50Z",
       "createdAt": "2026-12-12T03:24:49Z",
       "pushedAt": "2026-12-18T09:20:20Z"
     },
@@ -1143,8 +1298,8 @@
       "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ShintoKosei/Opusetta",
-      "stargazersCount": 1087,
-      "forksCount": 98,
+      "stargazersCount": 1132,
+      "forksCount": 102,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1159,9 +1314,38 @@
         "xposed"
       ],
       "releasesUrl": "https://api.github.com/repos/ShintoKosei/Opusetta/releases{/id}",
-      "updatedAt": "2026-12-20T02:40:47Z",
+      "updatedAt": "2026-12-21T03:38:02Z",
       "createdAt": "2026-12-11T22:53:47Z",
-      "pushedAt": "2026-12-17T04:07:16Z"
+      "pushedAt": "2026-12-20T16:43:10Z"
+    },
+    {
+      "id": 1492619298,
+      "name": "jingzhan-ADcc",
+      "fullName": "qq1316174657/jingzhan-ADcc",
+      "owner": {
+        "login": "qq1316174657",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/74409889?v=4"
+      },
+      "description": "镜站 MirrorStation —— AI API 中转站聚合管理 App：多家中转站的余额、用量、连通性和模型列表放在一个 App 里看，自动签到还带收益账本和趋势图，多账号隔离不串号，还有桌面小组件、跨站 AI 助手和本地代码工作区；支持 New API、Sub2API、Veloera、VoAPI，App 里直接登录各站。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/qq1316174657/jingzhan-ADcc",
+      "stargazersCount": 20,
+      "forksCount": 5,
+      "language": "HTML",
+      "topics": [
+        "ai-api",
+        "android",
+        "api-balance",
+        "check-in",
+        "new-api",
+        "relay",
+        "sub2api",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qq1316174657/jingzhan-ADcc/releases{/id}",
+      "updatedAt": "2026-12-20T16:19:40Z",
+      "createdAt": "2026-12-11T12:13:26Z",
+      "pushedAt": "2026-12-21T02:45:21Z"
     },
     {
       "id": 1492243674,
@@ -1174,8 +1358,8 @@
       "description": "原作者授权中文版 Hassle Kam.｜哈苏风格相机：XPAN 65:24 宽幅 / X2D II 4:3 · LUNA.4I 影像算法 · 胶片滤镜与 3D LUT · 电影感相框 · 桌面小部件",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Bai-2008/Hassle-Kam-CN",
-      "stargazersCount": 360,
-      "forksCount": 12,
+      "stargazersCount": 408,
+      "forksCount": 13,
       "language": null,
       "topics": [
         "android",
@@ -1189,9 +1373,9 @@
         "xpanmode"
       ],
       "releasesUrl": "https://api.github.com/repos/Bai-2008/Hassle-Kam-CN/releases{/id}",
-      "updatedAt": "2026-12-20T02:54:44Z",
+      "updatedAt": "2026-12-21T03:45:15Z",
       "createdAt": "2026-12-11T05:43:27Z",
-      "pushedAt": "2026-12-20T03:11:34Z"
+      "pushedAt": "2026-12-20T08:53:10Z"
     },
     {
       "id": 1492132732,
@@ -1318,7 +1502,7 @@
         "legado"
       ],
       "releasesUrl": "https://api.github.com/repos/aws2286172237-cpu/AzukiReader-Next/releases{/id}",
-      "updatedAt": "2026-12-20T03:04:30Z",
+      "updatedAt": "2026-12-20T23:33:23Z",
       "createdAt": "2026-12-10T15:40:13Z",
       "pushedAt": "2026-12-19T14:28:34Z"
     },
@@ -1333,8 +1517,8 @@
       "description": "SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku 免 Root 或原生 Root，可按卡槽设置、还原配置并在重启后自动恢复。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ken-0819/SIM-Air",
-      "stargazersCount": 240,
-      "forksCount": 6,
+      "stargazersCount": 254,
+      "forksCount": 7,
       "language": "Java",
       "topics": [
         "android",
@@ -1350,7 +1534,7 @@
         "sim-air"
       ],
       "releasesUrl": "https://api.github.com/repos/ken-0819/SIM-Air/releases{/id}",
-      "updatedAt": "2026-12-20T03:14:59Z",
+      "updatedAt": "2026-12-21T03:31:58Z",
       "createdAt": "2026-12-10T14:57:08Z",
       "pushedAt": "2026-12-19T06:38:46Z"
     },
@@ -1393,8 +1577,8 @@
       "description": "Open-source offline-first TikTok-style vertical video player for local storage & LAN SMB NAS (Flutter / Android / iOS / Desktop) | 开源离线本地与局域网 NAS (SMB) 短视频刷片播放器",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/youppos/AIxPlayer",
-      "stargazersCount": 21,
-      "forksCount": 4,
+      "stargazersCount": 26,
+      "forksCount": 5,
       "language": "Dart",
       "topics": [
         "android",
@@ -1412,9 +1596,9 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/youppos/AIxPlayer/releases{/id}",
-      "updatedAt": "2026-12-19T19:58:01Z",
+      "updatedAt": "2026-12-21T03:20:38Z",
       "createdAt": "2026-12-10T10:52:26Z",
-      "pushedAt": "2026-12-19T19:22:37Z"
+      "pushedAt": "2026-12-20T19:39:37Z"
     },
     {
       "id": 1490784652,
@@ -1448,222 +1632,6 @@
       "updatedAt": "2026-12-20T00:07:52Z",
       "createdAt": "2026-12-10T04:14:40Z",
       "pushedAt": "2026-12-19T19:55:49Z"
-    },
-    {
-      "id": 1490744913,
-      "name": "aurora-keep",
-      "fullName": "michinini/aurora-keep",
-      "owner": {
-        "login": "michinini",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/238134289?v=4"
-      },
-      "description": "Keep an Android app or game alive in a persistent Shizuku virtual display daemon — with live home preview, auto-rotation, real FPS & net speed, and optional auto-tap (no root).",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/michinini/aurora-keep",
-      "stargazersCount": 3,
-      "forksCount": 0,
-      "language": "Java",
-      "topics": [
-        "afk",
-        "android",
-        "android-app",
-        "auto-tap",
-        "background",
-        "daemon",
-        "fps-counter",
-        "gaming",
-        "hyperos",
-        "java",
-        "lightweight",
-        "no-root",
-        "redmi",
-        "shizuku",
-        "virtual-display",
-        "xiaomi"
-      ],
-      "releasesUrl": "https://api.github.com/repos/michinini/aurora-keep/releases{/id}",
-      "updatedAt": "2026-12-14T12:14:55Z",
-      "createdAt": "2026-12-10T03:24:35Z",
-      "pushedAt": "2026-12-10T13:16:37Z"
-    },
-    {
-      "id": 1490733056,
-      "name": "droidpod",
-      "fullName": "HyunSeob/droidpod",
-      "owner": {
-        "login": "HyunSeob",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6940487?v=4"
-      },
-      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/HyunSeob/droidpod",
-      "stargazersCount": 597,
-      "forksCount": 102,
-      "language": "Java",
-      "topics": [
-        "accessibility",
-        "ai-agent",
-        "ai-agents",
-        "android",
-        "android-automation",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "oauth2",
-        "remote-mcp",
-        "self-hosted",
-        "streamable-http",
-        "tailscale",
-        "tsnet"
-      ],
-      "releasesUrl": "https://api.github.com/repos/HyunSeob/droidpod/releases{/id}",
-      "updatedAt": "2026-12-20T03:10:19Z",
-      "createdAt": "2026-12-10T03:10:12Z",
-      "pushedAt": "2026-12-20T03:14:47Z"
-    },
-    {
-      "id": 1490597935,
-      "name": "borderlands2-vr-standalone",
-      "fullName": "Charliebear31/borderlands2-vr-standalone",
-      "owner": {
-        "login": "Charliebear31",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/97644415?v=4"
-      },
-      "description": "Run your own copy of Borderlands 2 VR natively on Meta Quest 2: x64 recompile + DXVK + OpenXR. No game files included.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Charliebear31/borderlands2-vr-standalone",
-      "stargazersCount": 26,
-      "forksCount": 0,
-      "language": "C",
-      "topics": [
-        "android",
-        "borderlands-2",
-        "borderlands-2-vr",
-        "dxvk",
-        "game-port",
-        "meta-quest",
-        "oculus-quest",
-        "openxr",
-        "quest-2",
-        "sidequest",
-        "standalone-vr",
-        "static-recompilation",
-        "unreal-engine-3",
-        "virtual-reality",
-        "vulkan"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Charliebear31/borderlands2-vr-standalone/releases{/id}",
-      "updatedAt": "2026-12-18T09:23:17Z",
-      "createdAt": "2026-12-10T00:13:33Z",
-      "pushedAt": "2026-12-16T04:09:48Z"
-    },
-    {
-      "id": 1490436846,
-      "name": "aura-island",
-      "fullName": "pixelpulsegb/aura-island",
-      "owner": {
-        "login": "pixelpulsegb",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/367130526?v=4"
-      },
-      "description": "Material 3 Expressive, 100% offline Dynamic Island for Android 12+ with 11 live cards, split pill, inline quick-reply, and 14 pixel & smooth-vector pet companions.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/pixelpulsegb/aura-island",
-      "stargazersCount": 23,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "dynamic-island",
-        "fdroid",
-        "jetpack-compose",
-        "kotlin",
-        "material3",
-        "open-source",
-        "pixel-art",
-        "privacy",
-        "shizuku"
-      ],
-      "releasesUrl": "https://api.github.com/repos/pixelpulsegb/aura-island/releases{/id}",
-      "updatedAt": "2026-12-18T11:11:54Z",
-      "createdAt": "2026-12-09T20:50:23Z",
-      "pushedAt": "2026-12-18T22:18:12Z"
-    },
-    {
-      "id": 1490267029,
-      "name": "tanukiyomi",
-      "fullName": "manucordob4/tanukiyomi",
-      "owner": {
-        "login": "manucordob4",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/195102080?v=4"
-      },
-      "description": "Free, open source manga reader for Android. A Mihon and TachiyomiSY fork for manga, manhwa, webtoons and comics, with reading stats and a tablet layout.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/manucordob4/tanukiyomi",
-      "stargazersCount": 3,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "android-tablet",
-        "comic-reader",
-        "comics",
-        "e-ink",
-        "jetpack-compose",
-        "kotlin",
-        "manga",
-        "manga-reader",
-        "manhua",
-        "manhwa",
-        "material-you",
-        "mihon",
-        "tachiyomi",
-        "tachiyomi-fork",
-        "tachiyomisy",
-        "webtoon"
-      ],
-      "releasesUrl": "https://api.github.com/repos/manucordob4/tanukiyomi/releases{/id}",
-      "updatedAt": "2026-12-18T16:22:35Z",
-      "createdAt": "2026-12-09T18:01:01Z",
-      "pushedAt": "2026-12-18T16:59:20Z"
-    },
-    {
-      "id": 1489998103,
-      "name": "android-acs",
-      "fullName": "706412584/android-acs",
-      "owner": {
-        "login": "706412584",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/113168461?v=4"
-      },
-      "description": "ACS - Android IDE with Gradle build, terminal, SDK manager and AI assistant",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/706412584/android-acs",
-      "stargazersCount": 33,
-      "forksCount": 2,
-      "language": "Java",
-      "topics": [
-        "android",
-        "android-app",
-        "android-application",
-        "android-development",
-        "android-library",
-        "android-studio",
-        "c",
-        "cmake",
-        "ide",
-        "ideas",
-        "java",
-        "java-8",
-        "ndk",
-        "ndk-build",
-        "ndk-cmake",
-        "ndk-library",
-        "rengong-zhineng"
-      ],
-      "releasesUrl": "https://api.github.com/repos/706412584/android-acs/releases{/id}",
-      "updatedAt": "2026-12-19T08:11:25Z",
-      "createdAt": "2026-12-09T14:20:11Z",
-      "pushedAt": "2026-12-19T16:49:14Z"
     }
   ]
 }
